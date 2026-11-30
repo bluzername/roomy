@@ -98,6 +98,9 @@ Or grab **Roomy-Setup.exe** (installs per-user, no admin needed) or **Roomy-port
 
 Requires Windows 10 version 2004 or later, or Windows 11.
 
+> [!IMPORTANT]
+> Roomy is only published here on GitHub, at [roomy.krezio.xyz](https://roomy.krezio.xyz) and on the [Microsoft Store](https://apps.microsoft.com/detail/9P983BK0XVMC?mode=direct). If a video, blog or download site links to Roomy anywhere else, don't run that file: a modified cleaner can do real damage.
+
 <p align="center">
   <video src="site/assets/video/roomy-demo.mp4" width="860" autoplay muted loop playsinline></video>
 </p>
