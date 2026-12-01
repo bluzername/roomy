@@ -4,7 +4,8 @@ Thanks for wanting to help. Roomy deletes files on people's PCs, so every change
 
 ## Before you open a pull request
 
-- **Bug fixes and translations:** go ahead and open a PR.
+- **Bug fixes:** go ahead and open a PR.
+- **Translations:** Roomy has five languages and **isn't taking new ones right now**. Fixes to the existing ones (English, Русский, 简体中文, Tiếng Việt, Português) are welcome.
 - **Anything else** (new features, refactors, performance tweaks, "cleanups"): open an [issue](https://github.com/krezio/roomy/issues) first and wait for a yes. Unrequested changes in these areas will usually be closed.
 - **Keep it small.** One fix or feature per PR. Large PRs that touch many unrelated things are hard to review safely and will be closed.
 
@@ -18,6 +19,8 @@ Thanks for wanting to help. Roomy deletes files on people's PCs, so every change
 AI tools are fine to use, but you're responsible for every line. PRs that look generated and untested, or whose description doesn't match the code, will be closed without a detailed review.
 
 ## Translations
+
+New languages are paused for now: every new piece of text has to be translated into each one, so more languages slow everything else down. Corrections to the existing translations are welcome.
 
 All text lives in `src/Roomy/Localization/strings.json`. See [the localization guide](src/Roomy/Localization/README.md). You only need to add your language to that one file.
 

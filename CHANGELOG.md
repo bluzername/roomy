@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+
+- **Vietnamese and Brazilian Portuguese.** Roomy now speaks Tiếng Việt and Português (Brasil), following your Windows language. Thanks to [@tienoho](https://github.com/tienoho) ([#17](https://github.com/krezio/roomy/pull/17)) and [@pedros-max](https://github.com/pedros-max) ([#18](https://github.com/krezio/roomy/pull/18)).
 ## 0.1.7
 
 - **Fixed: an error box when closing Roomy after a cleanup.** Cleaning temporary files could remove files that Roomy (and other single-file .NET apps) unpack into `%TEMP%\.net` and load while running. Cleanups now never touch those folders. Errors that happen while Roomy is already closing are logged without a dialog, and crash logs always use standard dates. Thanks to [@Nuermek](https://github.com/Nuermek) and [@ra5533](https://github.com/ra5533) for the reports and crash logs ([#10](https://github.com/krezio/roomy/issues/10), [#13](https://github.com/krezio/roomy/issues/13)).
