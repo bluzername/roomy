@@ -22,7 +22,7 @@ AI tools are fine to use, but you're responsible for every line. PRs that look g
 
 New languages are paused for now: every new piece of text has to be translated into each one, so more languages slow everything else down. Corrections to the existing translations are welcome.
 
-All text lives in `src/Roomy/Localization/strings.json`. See [the localization guide](src/Roomy/Localization/README.md). You only need to add your language to that one file.
+All text lives in `src/Roomy/Localization/strings.json`. To fix a translation, edit that one file and see [the localization guide](src/Roomy/Localization/README.md).
 
 ## Reporting bugs
 
